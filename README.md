@@ -1,39 +1,30 @@
-﻿# KasKu Ormawa — Manajemen Kas Organisasi
+﻿# KasKu Ormawa
 
-Aplikasi berbasis web menggunakan **Python** dan **Streamlit** untuk membantu organisasi mahasiswa (Ormawa) mencatat, merekap, mencari, dan mengelola arus kas pemasukan maupun pengeluaran secara terstruktur.
+Aplikasi pencatatan dan pengelolaan kas organisasi mahasiswa berbasis web menggunakan Python dan Streamlit. Aplikasi ini memudahkan bendahara atau pengurus untuk mencatat pemasukan, pengeluaran, memantau saldo secara *real-time*, serta mencari riwayat transaksi.
 
-## Fitur Utama
-* **Saldo & Rekap:** Menampilkan ringkasan Total Pemasukan, Total Pengeluaran, dan Saldo Akhir secara *real-time*.
-* **Tambah Transaksi:** Pencatatan pemasukan dan pengeluaran berdasarkan kategori khusus arus kas Ormawa.
-* **Ubah Data:** Memperbarui rincian atau nominal transaksi yang telah tercatat.
-* **Hapus Data:** Menghapus transaksi yang tidak valid atau salah input.
-* **Cari & Filter:** Memudahkan pencarian riwayat transaksi tertentu.
+## Link Aplikasi (Deploy)
+Akses aplikasi yang sudah ter-*deploy* melalui tautan berikut:  
+🔗 **[Buka Aplikasi KasKu Ormawa](https://[link-aplikasi-anda].streamlit.app)**
 
-## Struktur Proyek
-* `app.py` — Antarmuka utama web menggunakan Streamlit.
-* `logika.py` — Definisi kategori arus kas dan struktur kelas transaksi.
-* `penyimpanan.py` — Modul pengelolaan penyimpanan data transaksi.
-* `laporan.py` — Modul pengolahan rekapitulasi dan laporan kas.
-* `TESTING.md` — Dokumentasi hasil pengujian (*Black-Box Testing*) dan laporan *bug*.
-
-## Cara Menjalankan Aplikasi
+## Cara Menjalankan di Laptop
 1. **Clone repositori ini:**
    ```bash
    git clone https://github.com/rkasy/projek_akhir_DDP.git
    cd projek_akhir_DDP
    ```
-2. **Install library yang dibutuhkan:**
+
+2. **Install library yang diperlukan:**
    ```bash
    pip install streamlit pandas
    ```
-   *(Atau jalankan `pip install -r requirements.txt` jika daftar pustaka sudah diperbarui).*
-3. **Jalankan aplikasi:**
+
+3. **Jalankan aplikasinya:**
    ```bash
    streamlit run app.py
    ```
-4. Jika muncul permintaan *Email* di terminal pada saat pertama kali dijalankan, cukup tekan **Enter** untuk melewatinya. Aplikasi akan otomatis terbuka di browser pada alamat `http://localhost:8501`.
 
-## Pengujian & Dokumentasi
-Hasil pengujian fungsional (*Uji Benar/Salah*) serta analisis temuan *bug* dapat dilihat secara lengkap pada file [TESTING.md](./TESTING.md).
+4. Jika di terminal muncul permintaan *Email* saat pertama kali dijalankan, kosongkan saja dan langsung tekan **Enter**. Halaman web akan otomatis terbuka di browser.
 
+## Pengujian Aplikasi
+Dokumentasi lengkap mengenai skenario pengujian, bukti *screenshot*, dan catatan perbaikan *bug* dapat dilihat pada file **[TESTING.md](TESTING.md)**.
 
