@@ -25,12 +25,12 @@ def simpan_data(daftar_transaksi, nama_file=FILE_DATA):
         # Mengambil atribut dari setiap objek transaksi.
         for transaksi in daftar_transaksi:
             penulis.writerow({
-                "id": transaksi.id,
-                "tanggal": transaksi.tanggal,
-                "jenis": transaksi.jenis,
-                "nominal": transaksi.nominal,
-                "kategori": transaksi.kategori,
-                "keterangan": transaksi.keterangan,
+                "id": transaksi["id"],
+                "tanggal": transaksi["tanggal"],
+                "jenis": transaksi["jenis"],
+                "kategori": transaksi["kategori"],
+                "nominal": transaksi["nominal"],
+                "keterangan": transaksi["keterangan"],
             })
 
 
