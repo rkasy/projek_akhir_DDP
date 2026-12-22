@@ -19,8 +19,8 @@ Pengujian dilakukan pada aplikasi **KasKu Ormawa** yang sudah ter-*deploy* di St
 
 ## 📸 Bukti Pengujian
 
-![Bukti Pengujian KasKu Ormawa](bukti-pengujian.png)  
-**Skenario S02 & S08:** Tampilan halaman aplikasi KasKu Ormawa pada alamat `.streamlit.app` setelah perbaikan; transaksi berhasil tersimpan tanpa pesan error dan data tetap muncul meskipun browser telah di-*refresh*.
+![Bukti Pengujian KasKu Ormawa](bukti%20ss%20yang%20suda%20terdeploy.png)  
+**Skenario S01:** Tampilan halaman utama aplikasi KasKu Ormawa yang sudah ter-*deploy* pada alamat `.streamlit.app` saat kondisi awal; saldo dan rekap transaksi tampil sebesar Rp0 dengan rapi tanpa pesan error.
 
 **Ringkasan:** 8 dari 8 skenario lulus (setelah dilakukan perbaikan).
 
