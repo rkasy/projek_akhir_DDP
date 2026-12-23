@@ -1,4 +1,4 @@
-# 🧪 Laporan Hasil Pengujian — KasKu Ormawa
+#  Laporan Hasil Pengujian — KasKu Ormawa
 
 Pengujian dilakukan pada aplikasi **KasKu Ormawa** yang sudah ter-*deploy* di Streamlit Cloud, dengan menjalankan skenario seperti yang akan dilakukan pengguna.
 
@@ -17,7 +17,7 @@ Pengujian dilakukan pada aplikasi **KasKu Ormawa** yang sudah ter-*deploy* di St
 
 ---
 
-## 📸 Bukti Pengujian
+##  Bukti Pengujian
 
 ![Bukti Pengujian KasKu Ormawa](bukti%20ss%20yang%20suda%20terdeploy.png)  
 **Skenario S01:** Tampilan halaman utama aplikasi KasKu Ormawa yang sudah ter-*deploy* pada alamat `.streamlit.app` saat kondisi awal; saldo dan rekap transaksi tampil sebesar Rp0 dengan rapi tanpa pesan error.
@@ -26,7 +26,7 @@ Pengujian dilakukan pada aplikasi **KasKu Ormawa** yang sudah ter-*deploy* di St
 
 ---
 
-## 🛠️ Perbaikan Kasus yang Gagal
+## Perbaikan Kasus yang Gagal
 
 Kegagalan pada skenario S02 (Tambah Pemasukan), S03 (Tambah Pengeluaran), S05 (Ubah Transaksi), S07 (Hapus Transaksi), dan S08 (Persistensi Data) disebabkan oleh satu akar masalah yang sama pada file `penyimpanan.py` baris ke-28, yaitu error `AttributeError: 'dict' object has no attribute 'id'`. Saat pengguna menambah, mengubah, atau menghapus data, aplikasi berhasil memperbarui tampilan sementara di memori layar (`session_state`), tetapi selalu gagal saat mencoba menulis ulang perubahan tersebut ke file penyimpanan permanen (CSV/JSON), sehingga muncul kotak error merah dan data hilang ketika browser di-*refresh*.
 

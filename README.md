@@ -1,8 +1,8 @@
-﻿# 💰 KasKu Ormawa
+﻿#  KasKu Ormawa
 
 Aplikasi pencatatan keuangan dan kas organisasi mahasiswa (Ormawa) berbasis web yang dibangun menggunakan Python dan Streamlit. Aplikasi ini memudahkan pengurus dalam mencatat pemasukan, pengeluaran, memantau saldo secara *real-time*, serta menyimpan riwayat transaksi secara permanen.
 
-## ✨ Fitur Utama
+##  Fitur Utama
 * **Dashboard Saldo & Rekap:** Menampilkan total pemasukan, total pengeluaran, dan sisa saldo terkini secara otomatis.
 * **Tambah Transaksi:** Mencatat pemasukan dan pengeluaran berdasarkan kategori (misalnya Iuran Kas Anggota, Konsumsi, dll.) dengan validasi nominal agar tidak bernilai negatif.
 * **Ubah & Hapus Transaksi:** Memperbarui atau menghapus data transaksi yang sudah tersimpan.
@@ -11,7 +11,7 @@ Aplikasi pencatatan keuangan dan kas organisasi mahasiswa (Ormawa) berbasis web 
 
 ---
 
-## 📁 Struktur Proyek
+##  Struktur Proyek
 ```text
 ├── app.py               # File utama antarmuka aplikasi Streamlit
 ├── logika.py            # Logika perhitungan saldo dan validasi transaksi
